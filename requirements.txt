@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+numpy
+pillow
+matplotlib
+scikit-learn
+streamlit
+transformers
+accelerate
+monai
